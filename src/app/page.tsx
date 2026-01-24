@@ -1,66 +1,27 @@
-import Image from "next/image";
-import styles from "./page.module.css";
-
+import { Header } from './components/Header'
+import { TextAniamation } from './components/TextAnimation';
+import { topSection, homeTitle, pcImageStyle, portfolioSection } from './styles/home.css'
+import Image from 'next/image';
+import { DivAnimation } from './components/DivAnimation';
+ 
 export default function Home() {
-  return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+  return <>
+    <Header/>
+    <section className={topSection}>
+      <TextAniamation className={homeTitle}>
+        Construis ton PC
+      </TextAniamation>
+      <DivAnimation className={pcImageStyle} initial={{ opacity: 0, y: 523 }} animate={{ opacity: 1, y: 223 }} transition={{ duration: 0.4, delay: 0.4, type: "spring", bounce: 0.10 }}>
+         <Image
+            src="/PC-image.png"
+            alt="Image de build pc"
+            width={660}
+            height={646}
+          />
+      </DivAnimation>
+    </section>
+    <section className={portfolioSection}>
+      {/* Autres sections du site */}
+    </section>
+  </>
 }
