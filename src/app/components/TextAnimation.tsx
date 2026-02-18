@@ -1,12 +1,14 @@
 'use client';
 
+import { delay } from 'motion';
 import { motion } from 'motion/react';
 
-interface TextAniamationProps extends React.PropsWithChildren {
+interface TextAnimationProps extends React.PropsWithChildren {
     className?: string;
+    speed: number
 };
 
-export const TextAniamation = ({ children, className }: TextAniamationProps) => {
+export const TextAnimation = ({ children, className, speed }: TextAnimationProps) => {
   const text = typeof children === "string" ? children : "";
   const characters = text.split("");
 
@@ -14,7 +16,7 @@ export const TextAniamation = ({ children, className }: TextAniamationProps) => 
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: { staggerChildren: 0.02 },
+      transition: { staggerChildren: speed },
     },
   };
 
@@ -27,7 +29,8 @@ export const TextAniamation = ({ children, className }: TextAniamationProps) => 
     <motion.div
       variants={container}
       initial="hidden"
-      animate="visible"
+      whileInView="visible"
+      viewport={{once: true }}
       className={className} // Permet de passer vos styles CSS
       style={{ display: "inline-block" }}
     >

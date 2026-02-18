@@ -22,6 +22,17 @@ export const linkStyle = css({
     fontFamily: "body",
     _hover: {
         cursor: "pointer",
-        textDecoration: "underline",
-    }
+        _after: {
+            width: "100%",
+        }
+    },
+    _after: {
+        content: '""',
+        display: "block",
+        height: "2px",
+        width: "0%",
+        backgroundColor: "black",
+        transition: "width 0.25s ease-in-out",
+    },
+
 })

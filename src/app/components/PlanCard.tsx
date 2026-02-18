@@ -1,0 +1,37 @@
+import { advantageContainer, advantageDiv, bottomContainer, cardContainer, cardTitle, price, subtile, titleContainer, topContainer } from "../styles/plan-card.css"
+import Image from "next/image";
+import { Button } from "./Button";
+import { css } from "../../../styled-system/css/css";
+
+export interface PlanCardProps extends React.HTMLAttributes<HTMLDivElement> {
+    title: string,
+    advantages: string[],
+    price: number,
+    color: 'dark' | 'light',
+    icon: string
+};
+
+export const PlanCard = (props: PlanCardProps) => {
+    return <div style={{transform: props.color === 'dark' ? "translateY(-63px)" : "translateY(0px)"}} className={cardContainer + " " + css({background: props.color === 'dark' ? "#130F26" : "transparent", color: props.color === 'dark' ? "#FEFEFE" : "#130F26"})}>
+        <div className={topContainer}>
+            <div className={titleContainer}>
+                <Image src={`/icons/${props.icon}.svg`} alt="Logo Windows" width={40} height={40} unoptimized/>
+                <h2 className={cardTitle}>{props.title}</h2>
+            </div>
+            <span className={subtile}>Ce que vous obtiendrez</span>
+            <div className={advantageContainer}>
+                {props.advantages.map((advantage, index) => 
+                    <div key={index} className={advantageDiv}>
+                        <Image src={props.color === 'dark' ? "/icons/check.svg" : "/icons/dark-check.svg"} alt="Check icon" width={24} height={24} unoptimized/>
+                        <span>{advantage}</span>
+                    </div>
+                )}
+            </div>
+            <hr className={css({borderTop: props.color === 'dark' ? "2px dashed #FEFEFE" : "2px dashed #130F26"})}/>
+        </div>
+        <div className={bottomContainer}>
+            <span className={price}>{props.price}€</span>
+            <Button color={props.color}>Choisir</Button>
+        </div>   
+    </div>
+}
