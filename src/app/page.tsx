@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { DivAnimation } from './components/DivAnimation';
 import { PCCard } from './components/PCCard';
 import { PlanCard } from './components/PlanCard';
-import { p } from 'motion/react-client';
+import { Footer } from './components/Footer';
 
  
 export default function Home() {
@@ -46,5 +46,6 @@ export default function Home() {
         <PlanCard icon="screen"  color='light' title='Montage PC VIP' advantages={['Assemblage complet et minutieux des composants.', 'Cable Management premium', 'Installation de Windows (version d\'essai ou clé fournie).', 'Mise à jour du BIOS et paramétrage carte mère.', 'Optimisation windows (tests de stabilité et de température inclus)']} price={69.99}/>
       </div>
     </section>
+    <Footer/>
   </>
 }

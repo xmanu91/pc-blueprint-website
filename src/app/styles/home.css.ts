@@ -66,6 +66,7 @@ export const planSection = css({
     display: "flex",
     flexDirection: "column",
     alignItems: "center",
+    paddingBottom: "72px",
 });
 
 export const planCardContainer = css({
