@@ -24,7 +24,7 @@ export default function Home() {
           />
       </DivAnimation>
     </section>
-    <section className={portfolioSection}>
+    <section className={portfolioSection} id="portfolio">
       <div className={sectionTitleContainer}>
         <h2 className={sectionSubtitle}>Notre Portfolio</h2>
         <TextAnimation className={sectionTitle} speed={0.01}>Découvre ton futur PC</TextAnimation>
@@ -35,15 +35,15 @@ export default function Home() {
         <PCCard image='/PC3.png' number={3} style={{transform: "rotateZ(1.7deg)"}}/>
       </div>
     </section>
-    <section className={planSection}>
+    <section className={planSection} id="le-labo">
        <div className={sectionTitleContainer}>
         <h2 className={sectionSubtitle}>Le Labo</h2>
         <TextAnimation className={sectionTitle} speed={0.005}>Choisis  le  plan  adapté  à  ton  projet</TextAnimation>
       </div>
       <div className={planCardContainer}>
-        <PlanCard icon="pc-enceinte" color='light' title='Montage PC' advantages={['Assemblage complet et minutieux des composants.', 'Cable Management premium']} price={69.99}/>
+        <PlanCard icon="pc-enceinte" color='light' title='Montage PC' advantages={['Assemblage complet et minutieux des composants.', 'Cable Management premium']} price={49.99}/>
         <PlanCard icon="windows" color='dark' title='Montage PC + Windows' advantages={['Assemblage complet et minutieux des composants.', 'Cable Management premium', 'Installation de Windows (version d\'essai ou clé fournie).']} price={69.99}/>
-        <PlanCard icon="screen"  color='light' title='Montage PC VIP' advantages={['Assemblage complet et minutieux des composants.', 'Cable Management premium', 'Installation de Windows (version d\'essai ou clé fournie).', 'Mise à jour du BIOS et paramétrage carte mère.', 'Optimisation windows (tests de stabilité et de température inclus)']} price={69.99}/>
+        <PlanCard icon="screen"  color='light' title='Montage PC VIP' advantages={['Assemblage complet et minutieux des composants.', 'Cable Management premium', 'Installation de Windows (version d\'essai ou clé fournie).', 'Mise à jour du BIOS et paramétrage carte mère.', 'Optimisation windows (tests de stabilité et de température inclus)']} price={99.99}/>
       </div>
     </section>
     <Footer/>

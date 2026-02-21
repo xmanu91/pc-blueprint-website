@@ -6,8 +6,8 @@ export const Header = () => {
     return <header className={header}>
         <Logo/>
         <div className={linksContainer}>
-            <Link href={""} className={linkStyle}>Portflio</Link>
-            <Link href={""} className={linkStyle}>Le Labo</Link>
+            <Link href={"/#portfolio"} className={linkStyle}>Portflio</Link>
+            <Link href={"/#le-labo"} className={linkStyle}>Le Labo</Link>
         </div>
     </header>
 }

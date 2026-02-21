@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { layoutStyles } from "@/app/styles/layout.css"
 import { jetBrainsMono, clashDisplay } from "@/app/styles/fonts.css";
 import "./globals.css";
+import { css } from "../../styled-system/css";
 
 
 export const metadata: Metadata = {
@@ -15,7 +16,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={css({
+      scrollBehavior: "smooth",
+    })}>
       <body className={`${jetBrainsMono.variable} ${clashDisplay.variable} ${layoutStyles}`}>
         {children}
       </body>
