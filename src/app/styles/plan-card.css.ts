@@ -8,7 +8,11 @@ export const cardContainer = css({
     display: "flex",
     flexDirection: "column",
     justifyContent: "space-between",
-    gap: "16px"
+    gap: "16px",
+    border: "4px solid #E6E6E6",
+    lg: {
+        border: "none",
+    }
 });
 
 export const topContainer = css({
@@ -57,7 +61,6 @@ export const advantageDiv = css({
     fontWeight: 400,
     lineHeight: "120%"
 });
-
 
 export const price = css({
     fontSize: 32,

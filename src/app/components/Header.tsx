@@ -1,13 +1,15 @@
 import Link from "next/link"
-import { header, linksContainer, linkStyle } from "../styles/header.css"
+import { container, header, linksContainer, linkStyle } from "../styles/header.css"
 import { Logo } from "./Logo"
 
 export const Header = () => {
     return <header className={header}>
-        <Logo/>
-        <div className={linksContainer}>
-            <Link href={"/#portfolio"} className={linkStyle}>Portflio</Link>
-            <Link href={"/#le-labo"} className={linkStyle}>Le Labo</Link>
+        <div className={container}>
+            <Logo/>
+            <div className={linksContainer}>
+                <Link href={"/#portfolio"} className={linkStyle}>Portflio</Link>
+                <Link href={"/#le-labo"} className={linkStyle}>Le Labo</Link>
+            </div>
         </div>
     </header>
 }

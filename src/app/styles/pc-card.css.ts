@@ -7,8 +7,8 @@ export const cardContainer = css({
     backgroundSize: "20px 20px",
     backgroundPosition: "center center",
     padding: "24px",
-    width: 384,
-    height: 384,
+    width: "384px",
+    height: "384px",
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
@@ -19,6 +19,7 @@ export const cardContainer = css({
         filter: "saturate(1)",
         cursor: "pointer",
     }  
+
 });
 
 export const numberStyle = css({

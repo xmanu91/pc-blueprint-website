@@ -12,7 +12,7 @@ export interface PlanCardProps extends React.HTMLAttributes<HTMLDivElement> {
 };
 
 export const PlanCard = (props: PlanCardProps) => {
-    return <div style={{transform: props.color === 'dark' ? "translateY(-63px)" : "translateY(0px)"}} className={cardContainer + " " + css({background: props.color === 'dark' ? "#130F26" : "transparent", color: props.color === 'dark' ? "#FEFEFE" : "#130F26"})}>
+    return <div className={css({lg: {transform: props.color === 'dark' ? "translateY(-63px)" : "translateY(0px)"}}) + " " + css({background: props.color === 'dark' ? "#130F26" : "transparent", color: props.color === 'dark' ? "#FEFEFE" : "#130F26"}) + " " + cardContainer}>
         <div className={topContainer}>
             <div className={titleContainer}>
                 <Image src={`/icons/${props.icon}.svg`} alt="Logo Windows" width={40} height={40} unoptimized/>

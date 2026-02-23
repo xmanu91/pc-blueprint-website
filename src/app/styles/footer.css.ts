@@ -1,23 +1,38 @@
 import { css } from "../../../styled-system/css";
 
+export const footer = css({
+    display: "flex",
+    justifyContent: "center",
+    width: "100%",
+    backgroundColor: "#1E1E1E",
+});
+
 export const footerContainer = css({
     height: "406px",
+    width: "100%",
     display: "flex",
     flexDirection: "column",
     justifyContent: "space-between",
-    padding: "64px 122px",
-    backgroundColor: "#1E1E1E",
-    color: "#FFFAFA"
+    padding: "64px 60px",
+    color: "#FFFAFA",
+    md: {
+        padding: "64px 122px",
+    },
+    xl: {
+       width: "1980px",
+    }
 });
 
 export const contactContainer = css({
     display: "flex",
     flexDirection: "column",
+    justifyContent: "center",
     gap: "16px"
+    
 });
 
 export const contactTitle = css({
-    fontSize: "40px",
+    fontSize: {base: "36px", md: "32px"},
     fontWeight: "bold",
     fontFamily: "var(--font-clash-display)"
 });
@@ -45,7 +60,11 @@ export const legalContainer = css({
     alignItems: "center",
     color: "#FFFAFA",
     textDecoration: "none",
-    fontSize: "20px",
+    fontSize: "16px",
     fontWeight: "400",
     fontFamily: "JetBrains Mono, monospace",
+
+    md: {
+        fontSize: "20px",
+    }
 });

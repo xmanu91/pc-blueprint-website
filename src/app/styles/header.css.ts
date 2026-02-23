@@ -1,24 +1,36 @@
 import { css } from "../../../styled-system/css";
 
 export const header = css({
-    display: "flex",
     position: "absolute",
+    display: "flex",
+    zIndex: 10,
     width: "100%",
+    '2xl': {
+        justifyContent: "center",
+    },
+})
+
+export const container = css({
+    display: "flex",
     justifyContent: "space-between",
     alignItems: "center",
-    px: "62px",
-    py: "38px",
+    width: "100%",
+    px: {base: "20px",md: "62px"},
+    py: {base: "27px", md: "38px"},
     zIndex: 10,
+    '2xl': {
+        width: "1980px",
+    }
 }) 
 
 export const linksContainer = css({
     display: "flex",
     height: "min",
-    gap: "52px"
+    gap: {base: "16px", md: "52px"}
 })
 
 export const linkStyle = css({
-    fontSize: "24px",
+    fontSize: {base: "16px", md: "24px"},
     fontFamily: "body",
     _hover: {
         cursor: "pointer",
