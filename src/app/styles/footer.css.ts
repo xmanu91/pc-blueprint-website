@@ -13,7 +13,7 @@ export const footerContainer = css({
     display: "flex",
     flexDirection: "column",
     justifyContent: "space-between",
-    padding: "64px 60px",
+    padding: "64px 16px",
     color: "#FFFAFA",
     md: {
         padding: "64px 122px",

@@ -7,6 +7,7 @@ import { PCCard } from './components/PCCard';
 import { PlanCard } from './components/PlanCard';
 import { Footer } from './components/Footer';
 import { css } from '../../styled-system/css/css';
+import { Carousel } from './components/Carousel';
 
  
 export default function Home() {

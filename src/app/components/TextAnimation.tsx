@@ -1,7 +1,7 @@
 'use client';
 
-import { delay } from 'motion';
 import { motion } from 'motion/react';
+import { textAnimationChar, textAnimationRoot, textAnimationSpace, textAnimationWord } from '../styles/text-animation.css';
 
 interface TextAnimationProps extends React.PropsWithChildren {
     className?: string;
@@ -10,39 +10,57 @@ interface TextAnimationProps extends React.PropsWithChildren {
 
 export const TextAnimation = ({ children, className, speed }: TextAnimationProps) => {
   const text = typeof children === "string" ? children : "";
-  const characters = text.split("");
-
-  const container = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: { staggerChildren: speed },
-    },
-  };
+  const tokens = text.split(/(\s+)/);
+  const rootClassName = [textAnimationRoot, className].filter(Boolean).join(" ");
 
   const child = {
     hidden: { opacity: 0, y: 15 },
-    visible: { opacity: 1, y: 0 },
+    visible: (index: number) => ({
+      opacity: 1,
+      y: 0,
+      transition: { delay: index * speed },
+    }),
   };
 
+  let characterIndex = 0;
+
   return (
-    <motion.div
-      variants={container}
+    <motion.span
       initial="hidden"
       whileInView="visible"
       viewport={{once: true }}
-      className={className} // Permet de passer vos styles CSS
-      style={{ display: "inline-block" }}
+      className={rootClassName}
     >
-      {characters.map((char, i) => (
-        <motion.span 
-          key={i} 
-          variants={child}
-          style={{ display: "inline-block", whiteSpace: "pre" }}
-        >
-          {char}
-        </motion.span>
-      ))}
-    </motion.div>
+      {tokens.map((token, tokenIndex) => {
+        if (/^\s+$/.test(token)) {
+          return (
+            <span key={`space-${tokenIndex}`} className={textAnimationSpace}>
+              {token}
+            </span>
+          );
+        }
+
+        return (
+          <span
+            key={`word-${tokenIndex}`}
+            className={textAnimationWord}
+          >
+            {[...token].map((char, charIndex) => {
+              const currentIndex = characterIndex++;
+              return (
+                <motion.span
+                  key={`${tokenIndex}-${charIndex}`}
+                  variants={child}
+                  custom={currentIndex}
+                  className={textAnimationChar}
+                >
+                  {char}
+                </motion.span>
+              );
+            })}
+          </span>
+        );
+      })}
+    </motion.span>
   );
 };

@@ -14,7 +14,7 @@ export const topSection = css({
 export const topContainer = css({
    display: "flex",
    justifyContent: "center",
-   height: { base: "55vh", md: "100vh", '2xl': "90vh" },
+   height: { base: "60vh", md: "100vh", '2xl': "90vh" },
    overflow: "hidden",
    position: "relative",
    maxWidth: "1980px",
@@ -24,7 +24,7 @@ export const topContainer = css({
 });
 
 export const homeTitle = css({
-    fontSize: {base: "40px", sm: "64px", md: "118px", '2xl': "138px"},
+    fontSize: {base: "55px", sm: "64px", md: "118px", '2xl': "138px"},
     fontFamily: "var(--font-clash-display)",
     textAlign: "center",
     fontWeight: 657,
