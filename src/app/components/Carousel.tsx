@@ -1,22 +1,68 @@
 'use client'
 import useEmblaCarousel from 'embla-carousel-react'
 import { PCCard } from './PCCard'
+import { carouselStyles } from '../styles/carousel.css'
+import { NextButton, PrevButton, usePrevNextButtons } from './EmblaCarouselArrowButton'
+import { DotButton, useDotButton } from './EmblaCarouselDotButton'
+import { cardContainer } from '../styles/pc-card.css'
 
 export const Carousel = () => {
-  const [emblaRef] = useEmblaCarousel()
+  const [emblaRef, emblaApi] = useEmblaCarousel({ startIndex: 2, loop: true})
 
+  const { selectedIndex, scrollSnaps, onDotButtonClick } = useDotButton(emblaApi)
+
+  const {
+    prevBtnDisabled,
+    nextBtnDisabled,
+    onPrevButtonClick,
+    onNextButtonClick
+  } = usePrevNextButtons(emblaApi)
+  
   return (
-    <div className="embla">
-      <div className="embla__viewport" ref={emblaRef}>
-        <div className="embla__container">
-            <PCCard className="embla__slide"  image='/PC2.png' number={2} style={{transform: "rotateZ(-1.7deg)"}}/>
-            <PCCard className="embla__slide" image='/PC1.png' number={1}/>
-            <PCCard className="embla__slide" image='/PC3.png' number={3} style={{transform: "rotateZ(1.7deg)"}}/>
+    <div className={carouselStyles.root}>
+      <div className={carouselStyles.viewport} ref={emblaRef}>
+        <div className={carouselStyles.container}>
+          <div className={carouselStyles.slide}>
+            <PCCard className={cardContainer} image='/PC3.png' number={3} style={{transform: "rotateZ(1.7deg)"}}/>
+          </div>
+          <div className={carouselStyles.slide}>
+            <PCCard className={cardContainer} image='/PC2.png' number={2} style={{transform: "rotateZ(-1.7deg)"}}/>
+          </div>
+          <div className={carouselStyles.slide}>
+            <PCCard className={cardContainer} image='/PC1.png' number={1}/>
+          </div>
+          <div className={carouselStyles.slide}>
+            <PCCard className={cardContainer} image='/PC3.png' number={3} style={{transform: "rotateZ(1.7deg)"}}/>
+          </div>
+          <div className={carouselStyles.slide}>
+            <PCCard className={cardContainer} image='/PC2.png' number={2} style={{transform: "rotateZ(-1.7deg)"}}/>
+          </div>
         </div>
       </div>
 
-      <button className="embla__prev">Scroll to prev</button>
-      <button className="embla__next">Scroll to next</button>
+      <div className={carouselStyles.buttons}>
+        <PrevButton 
+          onClick={onPrevButtonClick} 
+          disabled={prevBtnDisabled} 
+        />
+
+        <div className={carouselStyles.dots}>
+          {scrollSnaps.map((_, index) => (
+            <DotButton
+              key={index}
+              onClick={() => onDotButtonClick(index)}
+              className={carouselStyles.dot}
+              // Utilisation du data-attribute pour le style "selected"
+              data-selected={index === selectedIndex}
+            />
+          ))}
+        </div>
+
+        <NextButton 
+          onClick={onNextButtonClick} 
+          disabled={nextBtnDisabled} 
+        />
+      </div>
     </div>
   )
 }

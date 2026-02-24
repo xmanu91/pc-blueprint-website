@@ -38,11 +38,7 @@ export default function Home() {
         <h2 className={sectionSubtitle}>Notre Portfolio</h2>
         <TextAnimation className={sectionTitle} speed={0.01}>Découvre ton futur PC</TextAnimation>
       </div>
-      <div className={cardCarousel}>
-        <PCCard image='/PC2.png' number={2} style={{transform: "rotateZ(-1.7deg)"}}/>
-        <PCCard image='/PC1.png' number={1}/>
-        <PCCard image='/PC3.png' number={3} style={{transform: "rotateZ(1.7deg)"}}/>
-      </div>
+      <Carousel/>
     </section>
     <section className={planSection} id="le-labo">
        <div className={sectionTitleContainer}>

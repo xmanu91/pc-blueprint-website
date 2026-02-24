@@ -1,5 +1,4 @@
 import { defineConfig } from "@pandacss/dev";
-import { title } from "process";
 
 export default defineConfig({
   // Whether to use css reset
