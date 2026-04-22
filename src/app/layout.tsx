@@ -34,8 +34,9 @@ const jsonLd = {
   "telephone": "+33645264409", 
   "description": "Montage de PC sur mesure, gaming et professionnel.",
   "address": {
-    "@type": "78960",
-    "addressLocality": "Voisins-le-Bretonneux", // Optionnel : pour le référencement local
+    "@type": "PostalAddress",
+    "addressLocality": "Voisins-le-Bretonneux",
+    "postalCode": "78960",
     "addressCountry": "FR"
   }
 };
