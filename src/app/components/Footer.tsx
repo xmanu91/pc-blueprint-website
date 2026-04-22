@@ -23,7 +23,7 @@ export const Footer = () => {
                 |
                 <Link href="/terms-of-service">Support</Link>
                 |
-                <Link href="/privacy-policy">Politique de confidentialité</Link>
+                <Link href="/privacy">Politique de confidentialité</Link>
             </div>
         </div>
     </footer>

@@ -276,7 +276,7 @@ export const Form = () => {
         <div className={topContainer}>
             <h1 className={title}>Presque terminé ! ({step + 1}/4)
                 <br /> Configurons votre futur PC.</h1>
-            <p className={subtitle}>Nous allons voir ensembles quels sont vos besoins pour une config adaptée !</p>
+            <p className={subtitle}>Nous allons voir ensemble quels sont vos besoins pour une config adaptée !</p>
         </div>
         <div className={formContainer}>
             <div className={formStepContainer}>

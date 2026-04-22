@@ -9,7 +9,7 @@ export const Header = () => {
                 <Logo/>
             </Link>
             <div className={linksContainer}>
-                <Link href={"/#portfolio"} className={linkStyle}>Portflio</Link>
+                <Link href={"/#portfolio"} className={linkStyle}>PortFolio</Link>
                 <Link href={"/#le-labo"} className={linkStyle}>Le Labo</Link>
             </div>
         </div>
