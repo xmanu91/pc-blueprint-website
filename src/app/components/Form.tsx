@@ -27,6 +27,14 @@ const formStepContainer = css({
     maxWidth: "540px",
     order: { base: 2, lg: 1 },
 });
+const honeypotInput = css({
+    position: "absolute",
+    left: "-9999px",
+    width: "1px",
+    height: "1px",
+    opacity: 0,
+    pointerEvents: "none",
+});
 
 const initialFormData: PcBlueprintFormData = {
     planId: "basic",
@@ -41,6 +49,7 @@ const initialFormData: PcBlueprintFormData = {
     budget: "",
     delay: "asap",
     details: "",
+    website: "",
 };
 
 const getFieldErrors = (issues: Partial<Record<keyof PcBlueprintFormData, string[]>>) =>
@@ -142,6 +151,16 @@ export const LastWordForm = ({ values, onChange }: StepProps) =>
                 placeholder='"Je veux un PC très silencieux" ou "Full blanc avec du RGB partout"'
                 value={values.details}
                 onChange={(value) => onChange("details", value)}
+            />
+            <input
+                className={honeypotInput}
+                type="text"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                name="website"
+                value={values.website ?? ""}
+                onChange={(event) => onChange("website", event.target.value)}
             />
         </div>
     </div>
