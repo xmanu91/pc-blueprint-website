@@ -112,7 +112,7 @@ export async function POST(request: Request) {
 
     const { data, error } = await resend.emails.send({
       from: "notification@pcblueprint.fr",
-      to: ["pcblueprint78@gmail.com"],
+      to: [process.env.NOTIFICATION_EMAIL ?? "contact@blueprint.fr"],
       subject: "Notification de Requête",
       react: EmailTemplate(validation.data),
     });
