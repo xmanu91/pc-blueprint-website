@@ -78,10 +78,14 @@ export const cardCarousel = css({
 });
 
 export const planSection = css({
+    vsm: {
+        paddingTop: "0px",
+    },
     display: "flex",
     flexDirection: "column",
     alignItems: "center",
     paddingBottom: "72px",
+    paddingTop: "250px",
 });
 
 export const planCardContainer = css({
@@ -92,6 +96,10 @@ export const planCardContainer = css({
     width: "fit-content",
     borderRadius: 10,
     marginTop: "50px",
+    padding: "0px 10px",
+    vsm: {
+        padding: "0px 0px",
+    },
     lg: {
         marginTop: "100px",
         height: "652px",

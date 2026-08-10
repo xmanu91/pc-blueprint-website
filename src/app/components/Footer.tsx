@@ -10,18 +10,16 @@ export const Footer = () => {
                 <div className={linkContainer}>
                     <div className={linkStyle}>
                         <Image src="/icons/email.svg" alt="Email icon" width={16} height={16} />
-                        <Link href="mailto:contact@pcblueprint.fr">Email</Link>
+                        <Link href="mailto:pcblueprint78@gmail.com">Email</Link>
                     </div>
                     <div className={linkStyle}>
                         <Image src="/icons/instagram.svg" alt="Instagram icon" width={16} height={16} />
-                        <Link href="https://instagram.com/" target="_blank">Instagram</Link>
+                        <Link href="https://www.instagram.com/pcblueprint" target="_blank">Instagram</Link>
                     </div>
                 </div>
             </div>
             <div className={legalContainer}>
                 <p>©PC BLUEPRINT</p>
-                |
-                <Link href="/terms-of-service">Support</Link>
                 |
                 <Link href="/privacy">Politique de confidentialité</Link>
             </div>

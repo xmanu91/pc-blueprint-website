@@ -23,6 +23,14 @@ export default defineConfig({
           big: { value: 'var(--font-clash-display), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' },
         },
       },
+      breakpoints: {
+        vsm: '480px',
+        sm: '640px',
+        md: '768px',
+        lg: '1024px',
+        xl: '1280px',
+        '2xl': '1536px'
+      },
     },
   },
 

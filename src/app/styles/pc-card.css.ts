@@ -7,7 +7,7 @@ export const cardContainer = css({
     backgroundSize: "20px 20px",
     backgroundPosition: "center center",
     padding: "24px",
-    width: "384px",
+    width: "348px",
     height: "384px",
     display: "flex",
     justifyContent: "center",
@@ -18,8 +18,8 @@ export const cardContainer = css({
     _hover: {
         filter: "saturate(1)",
         cursor: "pointer",
-    }  
-
+    },
+    vsm: { width: "384px" }
 });
 
 export const numberStyle = css({
