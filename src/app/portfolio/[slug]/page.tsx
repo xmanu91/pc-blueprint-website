@@ -23,6 +23,7 @@ import {
   portfolioElementEnterDelay5,
   portfolioElementEnterDelay6,
   portfolioReveal,
+  projectInfo,
   projectDescription,
   projectSubtitle,
   projectTitle,
@@ -63,7 +64,7 @@ export default async function PortfolioProjectPage({
         <div className={enter(imageBackground)}>
           <Image src={project.image} alt={project.imageAlt} width={290} height={300} loading="eager" />
         </div>
-        <div>
+        <div className={projectInfo}>
           <h1 className={enter(projectTitle, portfolioElementEnterDelay1)}>{project.title}</h1>
           <div className={enter(formulaTag, portfolioElementEnterDelay2)}>{project.formula}</div>
           <div className={enter(projectDescription, portfolioElementEnterDelay3)}>
