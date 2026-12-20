@@ -5,9 +5,18 @@ import { carouselStyles } from '../styles/carousel.css'
 import { NextButton, PrevButton, usePrevNextButtons } from './EmblaCarouselArrowButton'
 import { DotButton, useDotButton } from './EmblaCarouselDotButton'
 import { cardContainer } from '../styles/pc-card.css'
+import { portfolio } from '../data/portfolio'
+
+const orderedProjects = [...portfolio].reverse()
+const carouselProjects = portfolio.length > 1
+  ? [...orderedProjects, ...orderedProjects.slice(0, 2)]
+  : orderedProjects
 
 export const Carousel = () => {
-  const [emblaRef, emblaApi] = useEmblaCarousel({ startIndex: 2, loop: true})
+  const [emblaRef, emblaApi] = useEmblaCarousel({
+    startIndex: Math.max(0, portfolio.length - 1),
+    loop: portfolio.length > 1,
+  })
 
   const { selectedIndex, scrollSnaps, onDotButtonClick } = useDotButton(emblaApi)
 
@@ -22,21 +31,24 @@ export const Carousel = () => {
     <div className={carouselStyles.root}>
       <div className={carouselStyles.viewport} ref={emblaRef}>
         <div className={carouselStyles.container}>
-          <div className={carouselStyles.slide}>
-            <PCCard className={cardContainer} image='/PC3.png' number={3} style={{transform: "rotateZ(1.7deg)"}}/>
-          </div>
-          <div className={carouselStyles.slide}>
-            <PCCard className={cardContainer} image='/PC2.png' number={2} style={{transform: "rotateZ(-1.7deg)"}}/>
-          </div>
-          <div className={carouselStyles.slide}>
-            <PCCard className={cardContainer} image='/PC1.png' number={1}/>
-          </div>
-          <div className={carouselStyles.slide}>
-            <PCCard className={cardContainer} image='/PC3.png' number={3} style={{transform: "rotateZ(1.7deg)"}}/>
-          </div>
-          <div className={carouselStyles.slide}>
-            <PCCard className={cardContainer} image='/PC2.png' number={2} style={{transform: "rotateZ(-1.7deg)"}}/>
-          </div>
+          {carouselProjects.map((project, index) => (
+            <div className={carouselStyles.slide} key={`${project.slug}-${index}`}>
+              <PCCard
+                className={cardContainer}
+                image={project.image}
+                imageAlt={project.imageAlt}
+                number={project.number}
+                slug={project.slug}
+                style={
+                  index % 3 === 0
+                    ? { transform: "rotateZ(1.7deg)" }
+                    : index % 3 === 1
+                      ? { transform: "rotateZ(-1.7deg)" }
+                      : undefined
+                }
+              />
+            </div>
+          ))}
         </div>
       </div>
 

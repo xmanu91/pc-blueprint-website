@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "pc-gaming-nathan",
+    "number": 1,
+    "image": "/PC1.png",
+    "imageAlt": "PC gaming assemblé pour Nathan",
+    "title": "PC Gaming de Nathan",
+    "formula": "Formule Windows + Montage",
+    "projectTitle": "Le projet",
+    "description": "L'objectif de Nathan était de pouvoir jouer aux derniers titres AAA en 1440p avec un framerate élevé et fluide, tout en conservant la possibilité de streamer ses sessions sans baisse de performances. Côté design, le choix s'est porté sur un ensemble sobre et dynamique, dominé par le noir et rehaussé de subtiles touches de rouge.",
+    "solutionTitle": "La solution PCBLUEPRINT",
+    "steps": [
+      {
+        "title": "Choix des composants",
+        "description": "Dans le cadre de la formule Montage + Windows, la sélection des composants s'est concentrée sur le meilleur rapport performances/prix pour respecter son budget."
+      },
+      {
+        "title": "Montage & cable management",
+        "description": "L'intégration comprend un cable management minutieux pour optimiser le flux d'air."
+      },
+      {
+        "title": "Installation et configuration",
+        "description": "Windows, les pilotes de la carte graphique et le profil XMP de la RAM ont été préinstallés et configurés afin d'offrir une machine prête à l'emploi dès son branchement."
+      }
+    ],
+    "configurationTitle": "La configuration",
+    "components": [
+      { "name": "Processeur", "value": "Intel Core i5-11400F" },
+      { "name": "Carte graphique", "value": "NVIDIA GeForce RTX 3050" },
+      { "name": "Mémoire vive", "value": "16 Go DDR4" },
+      { "name": "Carte mère", "value": "Gigabyte H510m Micro-ATX" },
+      { "name": "Stockage", "value": "SSD Kingston 240 Go" },
+      { "name": "Alimentation", "value": "Cooler Master 750W semi-modulaire" },
+      { "name": "Boîtier", "value": "Cooler Master MB520" }
+    ]
+  },
+  {
+    "slug": "pc-gaming-02",
+    "number": 2,
+    "image": "/PC2.png",
+    "imageAlt": "PC gaming du portfolio, fiche à compléter",
+    "title": "PC Gaming 02",
+    "formula": "Formule à renseigner",
+    "projectTitle": "Le projet",
+    "description": "Renseigne ici le besoin du client, ses usages et ses préférences pour le design du PC.",
+    "solutionTitle": "La solution PCBLUEPRINT",
+    "steps": [],
+    "configurationTitle": "La configuration",
+    "components": []
+  },
+  {
+    "slug": "pc-gaming-03",
+    "number": 3,
+    "image": "/PC3.png",
+    "imageAlt": "PC gaming du portfolio, fiche à compléter",
+    "title": "PC Gaming 03",
+    "formula": "Formule à renseigner",
+    "projectTitle": "Le projet",
+    "description": "Renseigne ici le besoin du client, ses usages et ses préférences pour le design du PC.",
+    "solutionTitle": "La solution PCBLUEPRINT",
+    "steps": [],
+    "configurationTitle": "La configuration",
+    "components": []
+  }
+]

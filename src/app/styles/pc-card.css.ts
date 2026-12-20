@@ -1,12 +1,7 @@
 import { css } from "../../../styled-system/css/css";
 
 export const cardContainer = css({
-    border: "4px solid #E6E6E6",
-    borderRadius: "12px",
-    backgroundImage: "linear-gradient(to right, #E6E6E6 1px, transparent 1px), linear-gradient(to bottom, #E6E6E6 1px, transparent 1px)",
-    backgroundSize: "20px 20px",
-    backgroundPosition: "center center",
-    padding: "24px",
+    backgroundColor: "white",
     width: "348px",
     height: "384px",
     display: "flex",
@@ -20,6 +15,20 @@ export const cardContainer = css({
         cursor: "pointer",
     },
     vsm: { width: "384px" }
+});
+
+export const cardContent = css({
+    position: "absolute",
+    inset: 0,
+    border: "4px solid #E6E6E6",
+    borderRadius: "12px",
+    backgroundImage: "linear-gradient(to right, #E6E6E6 1px, transparent 1px), linear-gradient(to bottom, #E6E6E6 1px, transparent 1px)",
+    backgroundSize: "20px 20px",
+    backgroundPosition: "center center",
+    padding: "24px",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
 });
 
 export const numberStyle = css({

@@ -31,7 +31,7 @@ export const linksContainer = css({
 
 export const linkStyle = css({
     fontSize: {base: "20px", md: "24px"},
-    fontFamily: "body",
+    fontFamily: "JetBrains Mono, monospace",
     _hover: {
         cursor: "pointer",
         _after: {
