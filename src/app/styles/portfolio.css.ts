@@ -35,8 +35,6 @@ export const imageBackground = css({
     border: "1px solid #E4E4E0",
     "& img": {
         display: "block",
-        width: "100%",
-        height: "auto",
     },
     lg: {
         width: "420px",
