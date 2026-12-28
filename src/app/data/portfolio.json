@@ -25,13 +25,14 @@
     ],
     "configurationTitle": "La configuration",
     "components": [
-      { "name": "Processeur", "value": "Intel Core i5-11400F" },
-      { "name": "Carte graphique", "value": "NVIDIA GeForce RTX 3050" },
-      { "name": "Mémoire vive", "value": "16 Go DDR4" },
-      { "name": "Carte mère", "value": "Gigabyte H510m Micro-ATX" },
-      { "name": "Stockage", "value": "SSD Kingston 240 Go" },
-      { "name": "Alimentation", "value": "Cooler Master 750W semi-modulaire" },
-      { "name": "Boîtier", "value": "Cooler Master MB520" }
+      { "name": "Processeur", "value": "Intel Core i5-14400F" },
+      { "name": "Carte graphique", "value": "AMD RX 9060 XT 16GO" },
+      { "name": "Mémoire vive", "value": "32 Go DDR4" },
+      { "name": "Ventirad", "value": "Gamma A40 ARGB BK" },
+      { "name": "Carte mère", "value": "ASUS PRIME B760M-A WIFI DDR4" },
+      { "name": "Stockage", "value": "SSD SAMSUNG 990 Pro 1TO GEN" },
+      { "name": "Alimentation", "value": "MSI MAG A650BN" },
+      { "name": "Boîtier", "value": "MSI MAG Forge M100A" }
     ]
   },
   {
